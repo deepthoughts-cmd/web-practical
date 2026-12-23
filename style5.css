@@ -1,0 +1,25 @@
+body {
+font-family: Arial;
+background-color: lightblue;
+text-align: center;
+margin: 20px;
+}
+
+h1 {
+color: darkblue;
+background-color: lightyellow;
+padding: 20px;
+}
+
+h2 {
+color: darkred;
+}
+
+p, li {
+font-size: 18px;
+}
+
+ul {
+display: inline-block;
+text-align: left;
+}
